@@ -1,0 +1,21 @@
+# --- padrão de projeto (template ~/.claude/templates/projeto-novo) ---
+/.local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.sqlite
+*.dump
+.claude/settings.local.json
+scratch/
+
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/

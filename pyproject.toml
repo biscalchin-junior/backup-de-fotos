@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "backup-fotos"
+version = "0.1.0"
+description = "Extrai e organiza o backup do Google Fotos (Takeout) com verificação de integridade."
+requires-python = ">=3.12"
+dependencies = ["Pillow>=11", "pillow-heif>=0.18"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+backup-fotos = "backup_fotos.cli:main"
+
+[project.gui-scripts]
+backup-fotos-janela = "backup_fotos.janela:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
