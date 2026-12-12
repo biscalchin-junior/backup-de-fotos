@@ -92,3 +92,7 @@ Linha de comando (faz a extração em etapas separadas):
 ```
 
 Os testes criam os próprios arquivos; nunca use fotos reais neles.
+
+## Licença
+
+[MIT](LICENSE): pode usar, copiar e modificar, mantendo o aviso de autoria. Sem garantia.
