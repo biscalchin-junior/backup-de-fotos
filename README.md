@@ -51,6 +51,22 @@ Antes de usar em fotos importantes, guarde os `.zip` originais e confira o resul
 2. Coloque todas as partes na mesma pasta, sem renomear e **sem extrair**.
 3. Reserve espaço: os `.zip` mais a biblioteca ocupam cerca do dobro do tamanho das fotos.
 
+### Opção que prefiro: mandar o Takeout para o OneDrive
+
+Baixar à mão várias partes grandes é cansativo. Dá um pouco de malabarismo para configurar, mas achei melhor
+deixar o OneDrive trazer os arquivos, **porque ele sincroniza sozinho**: não preciso clicar em cada parte nem
+ficar vigiando o download.
+
+1. No Takeout, em "Transferir para" (o destino da exportação), escolha **Adicionar ao OneDrive** e autorize o
+   acesso.
+2. No computador, deixe o aplicativo do OneDrive instalado e conectado à mesma conta.
+3. Quando a exportação aparecer no OneDrive, clique com o botão direito na pasta dela e escolha **Sempre manter
+   neste dispositivo**. Sem isso, os `.zip` podem ficar só na nuvem.
+4. Espere a sincronização terminar e aponte o programa para essa pasta.
+
+Atenção: os `.zip` precisam caber no seu OneDrive (o plano gratuito costuma ser pequeno para isso) e também no
+disco do computador.
+
 ## Instalação
 
 Precisa de Windows e [Python](https://www.python.org/downloads/) 3.12 ou mais novo (com Tkinter, que já vem no
